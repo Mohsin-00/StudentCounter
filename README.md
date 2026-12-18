@@ -49,15 +49,5 @@ lives in Firestore (not in memory), it survives app restarts.
 > **Security note:** Firestore *test mode* rules are open to anyone and expire
 > after 30 days. They are for development only and must never be used in production.
 
-## Screenshots
-| Input screen | Students list | Firebase Console |
-|---|---|---|
-| ![input](screenshots/input.png) | ![list](screenshots/list.png) | ![console](screenshots/console.png) |
 
-## Test cases
-| Test | Action | Expected |
-|---|---|---|
-| 1 | Save 3 records | Student-01, 02, 03 appear in Firestore |
-| 2 | Close/reopen, save another | Student-04 (no reset) |
-| 3 | Open View Students | All records shown |
-| 4 | Save with empty field(s) | Save blocked + validation message |
+
