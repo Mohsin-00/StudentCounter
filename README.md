@@ -1,8 +1,3 @@
-# Student Counter (Firebase Cloud Firestore)
-
-**Course:** Mobile Application Development (CS02310) - Assignment 04
-**Author:** <Your Name> | <Student ID> | Section <Your Section>
-
 ## Objective
 An Android app that saves student records in Firebase Cloud Firestore with
 sequential document IDs (`Student-01`, `Student-02`, `Student-03`, ...) and
